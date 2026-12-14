@@ -244,6 +244,13 @@ SPECTACULAR_SETTINGS = {
             ),
         },
         {
+            "name": "Pages",
+            "description": (
+                "**Project Pages & Documentation**\n\n"
+                "Create, read, update, archive, and delete rich-text documentation pages scoped to a project."
+            ),
+        },
+        {
             "name": "Work Items",
             "description": (
                 "**Work Items & Tasks**\n\n"

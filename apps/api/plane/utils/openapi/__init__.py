@@ -48,6 +48,8 @@ from .parameters import (
     FIELDS_PARAMETER,
     EXPAND_PARAMETER,
     ESTIMATE_ID_PARAMETER,
+    PAGE_ID_PARAMETER,
+    PAGE_TYPE_PARAMETER,
 )
 
 # Responses
@@ -131,6 +133,8 @@ from .examples import (
     ESTIMATE_UPDATE_EXAMPLE,
     ESTIMATE_POINT_CREATE_EXAMPLE,
     ESTIMATE_POINT_UPDATE_EXAMPLE,
+    PAGE_CREATE_EXAMPLE,
+    PAGE_UPDATE_EXAMPLE,
     # Response Examples
     CYCLE_EXAMPLE,
     TRANSFER_CYCLE_ISSUE_SUCCESS_EXAMPLE,
@@ -152,6 +156,7 @@ from .examples import (
     STICKY_EXAMPLE,
     ESTIMATE_EXAMPLE,
     ESTIMATE_POINT_EXAMPLE,
+    PAGE_EXAMPLE,
 )
 
 # Helper decorators
@@ -175,6 +180,7 @@ from .decorators import (
     state_docs,
     estimate_docs,
     estimate_point_docs,
+    page_docs,
 )
 
 # Schema processing hooks
@@ -217,6 +223,8 @@ __all__ = [
     "FIELDS_PARAMETER",
     "EXPAND_PARAMETER",
     "ESTIMATE_ID_PARAMETER",
+    "PAGE_ID_PARAMETER",
+    "PAGE_TYPE_PARAMETER",
     # Responses
     "UNAUTHORIZED_RESPONSE",
     "FORBIDDEN_RESPONSE",
@@ -294,6 +302,8 @@ __all__ = [
     "ESTIMATE_UPDATE_EXAMPLE",
     "ESTIMATE_POINT_CREATE_EXAMPLE",
     "ESTIMATE_POINT_UPDATE_EXAMPLE",
+    "PAGE_CREATE_EXAMPLE",
+    "PAGE_UPDATE_EXAMPLE",
     # Response Examples
     "CYCLE_EXAMPLE",
     "TRANSFER_CYCLE_ISSUE_SUCCESS_EXAMPLE",
@@ -315,6 +325,7 @@ __all__ = [
     "STICKY_EXAMPLE",
     "ESTIMATE_EXAMPLE",
     "ESTIMATE_POINT_EXAMPLE",
+    "PAGE_EXAMPLE",
     # Decorators
     "workspace_docs",
     "project_docs",
@@ -335,6 +346,7 @@ __all__ = [
     "state_docs",
     "estimate_docs",
     "estimate_point_docs",
+    "page_docs",
     # Hooks
     "preprocess_filter_api_v1_paths",
     "generate_operation_summary",

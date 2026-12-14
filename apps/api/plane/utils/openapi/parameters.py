@@ -518,3 +518,20 @@ ESTIMATE_ID_PARAMETER = OpenApiParameter(
     type=OpenApiTypes.UUID,
     location=OpenApiParameter.PATH,
 )
+
+PAGE_ID_PARAMETER = OpenApiParameter(
+    name="page_id",
+    description="The unique identifier of the page.",
+    required=True,
+    type=OpenApiTypes.UUID,
+    location=OpenApiParameter.PATH,
+)
+
+PAGE_TYPE_PARAMETER = OpenApiParameter(
+    name="type",
+    type=OpenApiTypes.STR,
+    location=OpenApiParameter.QUERY,
+    description="Filter pages by scope: all, public, private, or archived.",
+    required=False,
+    enum=["all", "public", "private", "archived"],
+)

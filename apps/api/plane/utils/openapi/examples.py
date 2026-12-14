@@ -882,6 +882,56 @@ SAMPLE_ESTIMATE_POINT = {
     "created_at": "2024-01-01T10:30:00Z",
 }
 
+PAGE_CREATE_EXAMPLE = OpenApiExample(
+    "PageCreateSerializer",
+    summary="Create Project Page",
+    description="Create a new project page with HTML content",
+    value={
+        "name": "Architecture Overview",
+        "description_html": "<p>Initial architecture overview.</p>",
+        "access": 0,
+        "color": "#4ECDC4",
+    },
+    request_only=True,
+)
+
+PAGE_UPDATE_EXAMPLE = OpenApiExample(
+    "PageUpdateSerializer",
+    summary="Update Project Page",
+    description="Update an existing project page's title or HTML content",
+    value={
+        "name": "Architecture Overview (Updated)",
+        "description_html": "<p>Updated architecture overview.</p>",
+    },
+    request_only=True,
+)
+
+SAMPLE_PAGE = {
+    "id": "550e8400-e29b-41d4-a716-446655440000",
+    "name": "Architecture Overview",
+    "description_html": "<p>Initial architecture overview.</p>",
+    "description_stripped": "Initial architecture overview.",
+    "owned_by": "550e8400-e29b-41d4-a716-446655440001",
+    "access": 0,
+    "color": "#4ECDC4",
+    "is_locked": False,
+    "archived_at": None,
+    "parent_id": None,
+    "workspace": "550e8400-e29b-41d4-a716-446655440002",
+    "projects": ["550e8400-e29b-41d4-a716-446655440003"],
+    "project_ids": ["550e8400-e29b-41d4-a716-446655440003"],
+    "created_at": "2024-01-01T10:30:00Z",
+    "updated_at": "2024-01-01T10:30:00Z",
+}
+
+PAGE_EXAMPLE = OpenApiExample(
+    "PageResponse",
+    summary="Project Page",
+    description="Project page response example",
+    value=SAMPLE_PAGE,
+    response_only=True,
+)
+
 # Mapping of schema types to sample data
 SCHEMA_EXAMPLES = {
     "Issue": SAMPLE_ISSUE,
@@ -899,6 +949,7 @@ SCHEMA_EXAMPLES = {
     "Sticky": SAMPLE_STICKY,
     "Estimate": SAMPLE_ESTIMATE,
     "EstimatePoint": SAMPLE_ESTIMATE_POINT,
+    "Page": SAMPLE_PAGE,
 }
 
 
